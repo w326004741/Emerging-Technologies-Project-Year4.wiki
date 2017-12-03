@@ -1,4 +1,4 @@
-# Project 2017
+# [Project 2017](https://emerging-technologies.github.io/problems/project.html)
 The following are your instructions to complete the project for the module [Emerging Technologies](https://emerging-technologies.github.io/) for 2017. This project is worth 40% of your marks for the module. Please see the course homepage for the deadline.
 ## Overview
 In this project you will create a web application in Python to recognise digits in images. Users will be able to visit the web application through their browser, submit (or draw) an image containing a single digit, and the web application will respond with the digit contained in the image. You should use [tensorflow](https://www.tensorflow.org/) and [flask](http://flask.pocoo.org/) to do this. Note that accuracy of approximately 99% is considered excellent in recognising digits, so it is okay if your algorithm gets it wrong sometimes.
